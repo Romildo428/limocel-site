@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Limocel | Acessórios e Celulares</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --laranja: #f7931e;
+  --escuro: #111;
+  --cinza: #f4f4f4;
+  --branco: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--cinza);
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--escuro);
+  color: var(--branco);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header a {
+  color: var(--branco);
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(135deg, #000, #333);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+.btn {
+  background: var(--laranja);
+  color: black;
+  padding: 14px 30px;
+  border-radius: 6px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 25px;
+}
+
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 34px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.avaliacao {
+  border-left: 5px solid var(--laranja);
+}
+
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <strong>Limocel</strong>
+    <div>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Limocel — Acessórios e Celulares</h1>
+  <p>
+    Há <strong>9 anos</strong> no mercado oferecendo acessórios e celulares
+    com foco em qualidade, durabilidade e confiança.
+  </p>
+  <a class="btn" href="https://wa.me/558197811253" target="_blank">
+    Falar no WhatsApp
+  </a>
+</section>
+
+<section id="catalogo">
+  <h2>Catálogo Completo de Produtos</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Películas de Proteção</h3>
+      <p>
+        Trabalhamos com películas tradicionais de alta resistência,
+        garantindo proteção contra riscos, quedas leves e impactos do dia a dia.
+        Ideal para quem busca segurança sem perder a sensibilidade da tela.
+      </p>
+      <a class="btn" href="https://wa.me/558197811253">Comprar</a>
+    </div>
+
+    <div class="card">
+      <h3>Capinhas para Celular</h3>
+      <p>
+        Capinhas desenvolvidas para máxima durabilidade, absorção de impacto
+        e conforto no uso diário. Nossos clientes destacam a resistência mesmo
+        após longos períodos de uso contínuo.
+      </p>
+      <a class="btn" href="https://wa.me/558197811253">Comprar</a>
+    </div>
+
+    <div class="card">
+      <h3>Acessórios em Geral</h3>
+      <p>
+        Cabos reforçados, carregadores rápidos, suportes veiculares,
+        fones e diversos acessórios que passam por criteriosa seleção
+        de qualidade.
+      </p>
+      <a class="btn" href="https://wa.me/558197811253">Comprar</a>
+    </div>
+
+    <div class="card">
+      <h3>Celulares</h3>
+      <p>
+        Trabalhamos com aparelhos confiáveis, selecionados com base
+        em desempenho, custo-benefício e procedência segura.
+      </p>
+      <a class="btn" href="https://wa.me/558197811253">Comprar</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="diferenciais">
+  <h2>Por que escolher a Limocel?</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>9 Anos de Experiência</h3>
+      <p>
+        Nossa trajetória no mercado nos permitiu entender exatamente
+        o que o cliente precisa: produtos confiáveis e atendimento honesto.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Produtos Testados</h3>
+      <p>
+        Trabalhamos apenas com acessórios que atendem nossos padrões
+        de qualidade, resistência e durabilidade.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Atendimento Direto</h3>
+      <p>
+        Compra direta pelo WhatsApp, sem complicação, com suporte rápido
+        e personalizado.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <h2>O que nossos clientes dizem</h2>
+
+  <div class="grid">
+
+    <div class="card avaliacao">
+      <p>
+        “Comprei uma capinha há meses e continua perfeita.
+        Atendimento excelente e produto de qualidade.”
+      </p>
+      <strong>Cliente satisfeito</strong>
+    </div>
+
+    <div class="card avaliacao">
+      <p>
+        “Película de alta resistência de verdade.
+        Já caiu algumas vezes e salvou meu celular.”
+      </p>
+      <strong>Consumidor recorrente</strong>
+    </div>
+
+    <div class="card avaliacao">
+      <p>
+        “Compro sempre na Limocel, nunca tive problema.
+        Dá pra confiar, loja séria.”
+      </p>
+      <strong>Cliente fiel</strong>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Fale com a Limocel</h2>
+  <p style="text-align:center; font-size:18px;">
+    WhatsApp: <strong>(81) 9781-1253</strong><br>
+    Atendimento com confiança há 9 anos.
+  </p>
+</section>
+
+<footer>
+  © 2026 Limocel — Ampla experiência em acessórios e celulares
+</footer>
+
+</body>
+    </html>
